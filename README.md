@@ -10,17 +10,3 @@ Building modern web applications, AI-powered products, and useful digital experi
 
 </div>
 
----
-(https://github.com/soufianfallah)
-
----
-
-<div align="center">
-
-### Open to opportunities
-
-Development projects · Freelance · Collaborations
-
-[Let's Connect](https://www.linkedin.com/in/soufian-fall/)
-
-</div>
