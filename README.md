@@ -24,7 +24,7 @@ I'm a software developer from Morocco who enjoys turning ideas into clean, fast 
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,python,tailwind,git,github,vscode,codex&perline=10" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,python,tailwind,wordpress,postgres,azure,git,github,vscode&perline=7" alt="Tech stack" />
 
 </div>
 
