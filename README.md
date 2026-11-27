@@ -63,7 +63,7 @@ I'm a software developer from Morocco who enjoys turning ideas into clean, fast 
     </td>
     <td align="center" width="170">
       <a href="CREDLY_LINK_AZ900">
-        <img src="az-900.png" width="120" alt="Microsoft Certified: Azure Fundamentals (AZ-900)" />
+        <img src="Microsoft Certified Azure Fundamentals.png" width="120" alt="Microsoft Certified: Azure Fundamentals (AZ-900)" />
       </a>
       <br/><sub><b>Azure Fundamentals</b><br/>AZ-900</sub>
     </td>
