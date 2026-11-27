@@ -6,7 +6,7 @@
 
 Building modern web applications, AI-powered products, and useful digital experiences.
 
-[Portfolio](https://soufianfallah.is-a.dev/) · [LinkedIn](https://www.linkedin.com/in/soufian-fall/) · [Email](mailto:soufianfll39@gmail.com)
+[Portfolio](https://soufianfallah.is-a.dev/) · [LinkedIn](https://www.linkedin.com/in/soufian-fallah/) · [Email](mailto:soufianfll39@gmail.com)
 
 </div>
 
