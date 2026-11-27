@@ -29,7 +29,7 @@ I'm a software developer from Morocco who enjoys turning ideas into clean, fast 
 <br/>
 
 <img src="https://cdn.simpleicons.org/claude/D97757" width="48" height="48" alt="Claude Code" />
-<img src="https://cdn.simpleicons.org/openai/ffffff" width="48" height="48" alt="Codex" />
+<img src="https://unpkg.com/@lobehub/icons-static-png@latest/dark/codex.png" width="48" height="48" alt="Codex" />
 
 </div>
 
