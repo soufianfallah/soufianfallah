@@ -27,6 +27,7 @@ I'm a software developer from Morocco who enjoys turning ideas into clean, fast 
 <img src="https://skillicons.dev/icons?i=js,react,nextjs,nodejs,python,css,tailwind,wordpress,postgres,supabase,azure,git,github,vscode&perline=7" alt="Tech stack" />
 
 <br/>
+
 <img src="https://cdn.simpleicons.org/claude/D97757" width="48" height="48" alt="Claude Code" />
 <img src="https://cdn.simpleicons.org/openai/ffffff" width="48" height="48" alt="Codex" />
 
