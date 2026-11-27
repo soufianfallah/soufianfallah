@@ -24,13 +24,12 @@ I'm a software developer from Morocco who enjoys turning ideas into clean, fast 
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,python,tailwind,wordpress,postgres,azure,git,github,vscode&perline=7" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,python,css,tailwind,wordpress,postgres,supabase,azure,git,github,vscode&perline=7" alt="Tech stack" />
 
 <br/>
 
-![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
-![Codex](https://img.shields.io/badge/Codex-000000?style=for-the-badge)
+![Codex](https://img.shields.io/badge/Codex-412991?style=for-the-badge&logo=openai&logoColor=white)
 
 </div>
 
