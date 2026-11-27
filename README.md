@@ -24,7 +24,7 @@ I'm a software developer from Morocco who enjoys turning ideas into clean, fast 
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,python,tailwind,git,github,vscode&perline=10" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,python,tailwind,git,github,vscode,codex&perline=10" alt="Tech stack" />
 
 </div>
 
@@ -32,14 +32,8 @@ I'm a software developer from Morocco who enjoys turning ideas into clean, fast 
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=soufianfallah&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=soufianfallah&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
 </div>
 
-### 📌 Featured projects
-
-Pin your best 6 repos on your profile (Profile → Customize your pins), or list 2-3 here:
-
-- **[Project name](https://github.com/YOUR_USERNAME/repo)**: one line on what it does and the stack
-- **[Project name](https://github.com/YOUR_USERNAME/repo)**
