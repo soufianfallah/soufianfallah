@@ -26,6 +26,12 @@ I'm a software developer from Morocco who enjoys turning ideas into clean, fast 
 
 <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,python,tailwind,wordpress,postgres,azure,git,github,vscode&perline=7" alt="Tech stack" />
 
+<br/>
+
+![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-000000?style=for-the-badge)
+
 </div>
 
 ### 📊 GitHub stats
@@ -37,3 +43,39 @@ I'm a software developer from Morocco who enjoys turning ideas into clean, fast 
 
 </div>
 
+### 🎓 Certifications
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center" width="170">
+      <a href="CREDLY_LINK_AI900">
+        <img src="assets/certs/ai-900.png" width="120" alt="Microsoft Certified: Azure AI Fundamentals (AI-900)" />
+      </a>
+      <br/><sub><b>Azure AI Fundamentals</b><br/>AI-900</sub>
+    </td>
+    <td align="center" width="170">
+      <a href="CREDLY_LINK_DP900">
+        <img src="assets/certs/dp-900.png" width="120" alt="Microsoft Certified: Azure Data Fundamentals (DP-900)" />
+      </a>
+      <br/><sub><b>Azure Data Fundamentals</b><br/>DP-900</sub>
+    </td>
+    <td align="center" width="170">
+      <a href="CREDLY_LINK_AZ900">
+        <img src="assets/certs/az-900.png" width="120" alt="Microsoft Certified: Azure Fundamentals (AZ-900)" />
+      </a>
+      <br/><sub><b>Azure Fundamentals</b><br/>AZ-900</sub>
+    </td>
+    <td align="center" width="170">
+      <a href="JOBINTECH_CREDENTIAL_LINK">
+        <img src="assets/certs/ai-data-analyst.png" width="120" alt="AI-Augmented Data Analyst Qualification, Jobintech x AI Institute by Holmarcom" />
+      </a>
+      <br/><sub><b>AI-Augmented Data Analyst</b><br/>Jobintech · AI Institute</sub>
+    </td>
+  </tr>
+</table>
+
+<sub>Click any badge to verify it on Credly.</sub>
+
+</div>
