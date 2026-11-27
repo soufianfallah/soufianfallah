@@ -50,19 +50,19 @@ I'm a software developer from Morocco who enjoys turning ideas into clean, fast 
 <table>
   <tr>
     <td align="center" width="170">
-      <a href="CREDLY_LINK_AI900">
+      <a href="https://www.credly.com/badges/f5203429-9ceb-4db2-b490-95a6d6b3090e/public_url">
         <img src="azure-ai-fundamentals-600x600.png" width="120" alt="Microsoft Certified: Azure AI Fundamentals (AI-900)" />
       </a>
       <br/><sub><b>Azure AI Fundamentals</b><br/>AI-900</sub>
     </td>
     <td align="center" width="170">
-      <a href="CREDLY_LINK_DP900">
+      <a href="https://www.credly.com/badges/607d4632-b2a0-4245-9368-99fb4202e65d/public_url">
         <img src="azure-data-fundamentals-600x600.png" width="120" alt="Microsoft Certified: Azure Data Fundamentals (DP-900)" />
       </a>
       <br/><sub><b>Azure Data Fundamentals</b><br/>DP-900</sub>
     </td>
     <td align="center" width="170">
-      <a href="CREDLY_LINK_AZ900">
+      <a href="https://www.credly.com/badges/e4622985-7ac7-4320-9ed1-5a36a6dc15c3/public_url">
         <img src="Microsoft Certified Azure Fundamentals.png" width="120" alt="Microsoft Certified: Azure Fundamentals (AZ-900)" />
       </a>
       <br/><sub><b>Azure Fundamentals</b><br/>AZ-900</sub>
@@ -75,7 +75,5 @@ I'm a software developer from Morocco who enjoys turning ideas into clean, fast 
     </td>
   </tr>
 </table>
-
-<sub>Click any badge to verify it on Credly.</sub>
 
 </div>
