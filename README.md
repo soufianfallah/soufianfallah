@@ -32,16 +32,6 @@ I'm a software developer from Morocco who enjoys turning ideas into clean, fast 
 <img src="https://unpkg.com/@lobehub/icons-static-png@latest/dark/codex.png" width="48" height="48" alt="Codex" />
 
 </div>
-
-### 📊 GitHub stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=soufianfallah&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=soufianfallah&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-
-</div>
-
 ### 🎓 Certifications
 
 <div align="center">
