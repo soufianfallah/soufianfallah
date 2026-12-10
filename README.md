@@ -20,7 +20,7 @@
 
 I'm a software developer from Morocco who enjoys turning ideas into clean, fast and useful products, from web apps to AI-powered tools.
 
-### 🛠️ Tech stack
+ 🛠️ Tech stack
 
 <div align="center">
 
@@ -32,7 +32,7 @@ I'm a software developer from Morocco who enjoys turning ideas into clean, fast 
 <img src="https://unpkg.com/@lobehub/icons-static-png@latest/dark/codex.png" width="48" height="48" alt="Codex" />
 
 </div>
-### 🎓 Certifications
+ 🎓 Certifications
 
 <div align="center">
 
